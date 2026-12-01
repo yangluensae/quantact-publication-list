@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T22:16:17Z",
+  "generated_at": "2026-12-01T02:30:12Z",
   "member_count": 24,
   "orcid_linked_count": 24,
   "minimum_publication_year": 2000,
@@ -8,6 +8,21 @@
     "failed_orcid_records": 0
   },
   "publications": [
+    {
+      "title": "A common zero-inflation bivariate Poisson model with comonotonic and counter-monotonic shocks",
+      "journal": "Insurance: Mathematics and Economics",
+      "year": 2027,
+      "type": "journal-article",
+      "doi": "10.1016/j.insmatheco.2026.103319",
+      "url": "https://doi.org/10.1016/j.insmatheco.2026.103319",
+      "quantact_members": [
+        "Juliana Schulz"
+      ],
+      "orcid_ids": [
+        "0000-0001-7312-0167"
+      ],
+      "source": "Crossref (exact ORCID)"
+    },
     {
       "title": "When urban flood models disagree: hydrological equifinality as actuarial model risk: A. Charpentier",
       "journal": "European Actuarial Journal",
@@ -67,6 +82,21 @@
         "0000-0003-3654-6286"
       ],
       "source": "ORCID public record"
+    },
+    {
+      "title": "Varying Risk Exposure in Auto Insurance: A Weighted Tweedie Framework for Experience Rating and Cancelation Penalties",
+      "journal": "North American Actuarial Journal",
+      "year": 2026,
+      "type": "journal-article",
+      "doi": "10.1080/10920277.2026.2756408",
+      "url": "https://doi.org/10.1080/10920277.2026.2756408",
+      "quantact_members": [
+        "Jean-Philippe Boucher"
+      ],
+      "orcid_ids": [
+        "0000-0002-3363-0071"
+      ],
+      "source": "Crossref (exact ORCID)"
     },
     {
       "title": "Utility Maximization Under Endogenous Pricing",
@@ -202,6 +232,21 @@
       ],
       "orcid_ids": [
         "0000-0002-7141-1048"
+      ],
+      "source": "ORCID public record"
+    },
+    {
+      "title": "Polynomial-Preserving Processes and Volatility Modelling in Discrete Time",
+      "journal": null,
+      "year": 2026,
+      "type": "preprint",
+      "doi": "10.2139/ssrn.7698040",
+      "url": "https://doi.org/10.2139/ssrn.7698040",
+      "quantact_members": [
+        "Maciej Augustyniak"
+      ],
+      "orcid_ids": [
+        "0000-0003-1168-0198"
       ],
       "source": "ORCID public record"
     },
