@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:30:12Z",
+  "generated_at": "2026-12-15T10:08:53Z",
   "member_count": 24,
   "orcid_linked_count": 24,
   "minimum_publication_year": 2000,
@@ -20,6 +20,21 @@
       ],
       "orcid_ids": [
         "0000-0001-7312-0167"
+      ],
+      "source": "Crossref (exact ORCID)"
+    },
+    {
+      "title": "Who Leads Price Discovery? Latency Bias in Venue Information Shares",
+      "journal": null,
+      "year": 2026,
+      "type": "posted-content",
+      "doi": "10.2139/ssrn.7774563",
+      "url": "https://doi.org/10.2139/ssrn.7774563",
+      "quantact_members": [
+        "David Ardia"
+      ],
+      "orcid_ids": [
+        "0000-0003-2823-782X"
       ],
       "source": "Crossref (exact ORCID)"
     },
