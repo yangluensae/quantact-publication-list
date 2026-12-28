@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:08:53Z",
+  "generated_at": "2026-12-28T22:39:07Z",
   "member_count": 24,
   "orcid_linked_count": 24,
   "minimum_publication_year": 2000,
@@ -189,6 +189,21 @@
       "source": "ORCID public record"
     },
     {
+      "title": "sentopics: An R Package for Joint Sentiment and Topic Analysis of Textual Data",
+      "journal": null,
+      "year": 2026,
+      "type": "posted-content",
+      "doi": "10.2139/ssrn.7792179",
+      "url": "https://doi.org/10.2139/ssrn.7792179",
+      "quantact_members": [
+        "David Ardia"
+      ],
+      "orcid_ids": [
+        "0000-0003-2823-782X"
+      ],
+      "source": "Crossref (exact ORCID)"
+    },
+    {
       "title": "Recoverability of market-wide fair insurance premiums under selection bias",
       "journal": "Insurance: Mathematics and Economics",
       "year": 2026,
@@ -217,6 +232,21 @@
       ],
       "orcid_ids": [
         "0000-0002-8495-1983"
+      ],
+      "source": "ORCID public record"
+    },
+    {
+      "title": "Quantifying structural stability of transparent models for general insurance pricing",
+      "journal": "ArXiV",
+      "year": 2026,
+      "type": "preprint",
+      "doi": "10.48550/arxiv.2611.17308",
+      "url": "https://doi.org/10.48550/arxiv.2611.17308",
+      "quantact_members": [
+        "Marie-Pier Côté"
+      ],
+      "orcid_ids": [
+        "0000-0003-0383-1689"
       ],
       "source": "ORCID public record"
     },
@@ -514,6 +544,21 @@
       "type": "journal-article",
       "doi": "10.1080/10920277.2026.2752003",
       "url": "https://doi.org/10.1080/10920277.2026.2752003",
+      "quantact_members": [
+        "Yang Lu"
+      ],
+      "orcid_ids": [
+        "0000-0002-7141-1048"
+      ],
+      "source": "ORCID public record"
+    },
+    {
+      "title": "Modeling and A Posteriori Ratemaking for Multiple Perils with the Wishart-Gamma Random Effects Model",
+      "journal": "North American Actuarial Journal",
+      "year": 2026,
+      "type": "journal-article",
+      "doi": "10.1080/10920277.2026.2662305",
+      "url": "https://doi.org/10.1080/10920277.2026.2662305",
       "quantact_members": [
         "Yang Lu"
       ],
@@ -975,6 +1020,21 @@
       ],
       "orcid_ids": [
         "0000-0002-0912-2392"
+      ],
+      "source": "ORCID public record"
+    },
+    {
+      "title": "Confounding bias of a statistical functional",
+      "journal": "ArXiV",
+      "year": 2026,
+      "type": "preprint",
+      "doi": "10.48550/arxiv.2612.31294",
+      "url": "https://doi.org/10.48550/arxiv.2612.31294",
+      "quantact_members": [
+        "Marie-Pier Côté"
+      ],
+      "orcid_ids": [
+        "0000-0003-0383-1689"
       ],
       "source": "ORCID public record"
     },
@@ -1902,21 +1962,6 @@
         "0000-0001-5097-5269"
       ],
       "source": "Crossref (exact ORCID)"
-    },
-    {
-      "title": "Selection Bias in Insurance: Why Portfolio-Specific Fairness Fails to Extend Market-Wide",
-      "journal": "SSRN Electronic Journal",
-      "year": 2024,
-      "type": "preprint",
-      "doi": "10.2139/ssrn.5018749",
-      "url": "https://doi.org/10.2139/ssrn.5018749",
-      "quantact_members": [
-        "Marie-Pier Côté"
-      ],
-      "orcid_ids": [
-        "0000-0003-0383-1689"
-      ],
-      "source": "ORCID public record"
     },
     {
       "title": "Robust heavy-tailed versions of generalized linear models with applications in actuarial science",
